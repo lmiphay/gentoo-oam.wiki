@@ -14,4 +14,4 @@ The tools present in portage can be installed with:
 
 `emerge -av paprefs pavucontrol pavumeter`
 
-paman was tree cleaned a very long time ago.
+paman was tree cleaned [in 2009.](https://archives.gentoo.org/gentoo-dev-announce/message/9a3f2bbc5445ad5271cf7a6c1a0de86d)
