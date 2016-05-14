@@ -37,6 +37,9 @@ Uncomment these lines in /etc/anacrontab:
     7       10      cron.weekly     run-parts /etc/cron.weekly
     30      15      cron.monthly    run-parts /etc/cron.monthly
 
+### Test Run 
+
+    /etc/init.d/anacron start
 
 ### Reference
 
