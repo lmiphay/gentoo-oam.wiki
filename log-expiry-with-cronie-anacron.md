@@ -8,6 +8,11 @@ See the references for all the possible alternatives.
 
 ```emerge cronie anacron```
 
+Arrange to run as services/on-boot:
+
+    rc-config add cronie
+    rc-config add anacron
+
 ### Configure System Crontab
 
 Replace these lines in /etc/crontab:
