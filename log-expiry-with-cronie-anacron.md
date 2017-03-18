@@ -41,6 +41,10 @@ Uncomment these lines in /etc/anacrontab:
 
     /etc/init.d/anacron start
 
+### User Setup
+
+Non-root users need to be added to the cron group in order to create a crontab.
+
 ### Reference
 
 1. [gentoo cron documentation](https://wiki.gentoo.org/wiki/Cron)
